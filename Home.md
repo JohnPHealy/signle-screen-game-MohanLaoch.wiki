@@ -1,5 +1,7 @@
 # Single Game Screen 
 
+## Level Plan
+
 Below is the layout plan I made for my level.
 I wanted the level to introduce mechanics and features at a regular pace, while also making sense within context of the miniature story that I thought of for it.
 
