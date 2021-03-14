@@ -12,3 +12,11 @@ A water pool below some jumps.
 Camera interactions to put emphasis on certain areas.
 
 ![Level Plan](https://cdn.discordapp.com/attachments/802926338943221782/820772864470286406/Level.jpg)
+
+## Current Level (14/03/2021)
+
+Below is the current stage of the level. 
+Right now it is in a very basic barebones shape with only limited functions and no camera interactions.
+The plan over the next week is to add camera interactions and to make the level look much more like a level that you'd see in a video game.
+
+![Level as of 14/03/2021](https://cdn.discordapp.com/attachments/802926338943221782/820773655906091009/level_so_far.JPG)
