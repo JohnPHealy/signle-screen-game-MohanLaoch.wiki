@@ -1,5 +1,7 @@
 # Single Game Screen 
 
+## Ideas
+
 ## Level Plan
 
 Below is the layout plan I made for my level.
