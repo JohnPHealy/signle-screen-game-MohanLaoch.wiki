@@ -1,6 +1,8 @@
 # Single Game Screen 
 
 ## Ideas and inspirations
+Sideways elevators to add interesting failed jumped consequences.
+Elevators at the side of an enemy to make them jump.
 
 ## Level Plan
 
