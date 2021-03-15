@@ -1,6 +1,6 @@
 # Single Game Screen 
 
-## Ideas
+## Ideas and inspirations
 
 ## Level Plan
 
