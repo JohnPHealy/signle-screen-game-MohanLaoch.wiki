@@ -27,12 +27,12 @@ The plan over the next week is to add camera interactions and to make the level 
 ![Level as of 14/03/2021](https://cdn.discordapp.com/attachments/802926338943221782/820773655906091009/level_so_far.JPG)
 
 ## Changes to make from feedback
-Add camera transitions that allow players to see what's ahead of them. [ ]
+Add camera transitions that allow players to see what's ahead of them. [x]
 
 Some possible objects to collect along the way. [ ]
 
-Change the speed of the player and enemies so that they're a little slower. [ ]
+Change the speed of the player and enemies so that they're a little slower. [x]
 
 Possible dash mechanic. [ ]
 
-Remove the ability to wall jump. [ ]
+Remove the ability to wall jump. [x]
