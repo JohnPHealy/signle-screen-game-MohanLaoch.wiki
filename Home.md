@@ -51,3 +51,17 @@ There are now smooth camera transitions.
 There are now coins to collect and a reward chest at the end.
 
 There are also UI elements too.
+
+## Crediting
+
+Goblin Sprite: https://www.deviantart.com/ra2a/art/Goblin-Pixel-16x16-656801686
+
+Treasure Chest Sprite: http://pixelartmaker.com/art/ea5b0b790e16511
+
+Coin Sprite: https://www.reddit.com/r/PixelArt/comments/a6ffxj/copyright_free_pixel_art_gold_coin/
+
+Whitebox tileset: https://www.kenney.nl/assets/scribble-platformer
+
+Level tileset: https://opengameart.org/content/minimalist-pixel-tileset
+
+Laoch (Character) Sprite: 
