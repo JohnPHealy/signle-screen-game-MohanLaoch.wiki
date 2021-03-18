@@ -65,3 +65,5 @@ Whitebox tileset: https://www.kenney.nl/assets/scribble-platformer
 Level tileset: https://opengameart.org/content/minimalist-pixel-tileset
 
 Laoch (Character) Sprites: 
+
+Parallax Script: firewatersun (Basil Lim) https://discord.com/channels/354267704212848640/754997081407619083/811278306984591400
