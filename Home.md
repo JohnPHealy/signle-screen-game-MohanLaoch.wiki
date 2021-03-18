@@ -37,6 +37,9 @@ Possible dash mechanic. [ ]
 
 Remove the ability to wall jump. [x]
 
+
+I am currently planning on working on the dash mechanic, though given time constraints I will see how that goes.
+
 ## Current Level (18/03/2021)
 
 ![Level as of 18/03/2021](https://cdn.discordapp.com/attachments/159379285704966144/822246760725348404/Gameview.JPG)
