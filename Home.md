@@ -64,4 +64,4 @@ Whitebox tileset: https://www.kenney.nl/assets/scribble-platformer
 
 Level tileset: https://opengameart.org/content/minimalist-pixel-tileset
 
-Laoch (Character) Sprite: 
+Laoch (Character) Sprites: 
