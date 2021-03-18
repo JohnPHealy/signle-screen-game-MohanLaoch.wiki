@@ -38,8 +38,16 @@ Possible dash mechanic. [ ]
 Remove the ability to wall jump. [x]
 
 
-I am currently planning on working on the dash mechanic, though given time constraints I will see how that goes.
+All other improvements from the feedback have been made. I am currently planning on working on the dash mechanic, though given time constraints I will see how that goes.
 
 ## Current Level (18/03/2021)
 
 ![Level as of 18/03/2021](https://cdn.discordapp.com/attachments/159379285704966144/822246760725348404/Gameview.JPG)
+
+As of now the level now looks a lot more appealing as well as has some new features.
+
+There are now smooth camera transitions.
+
+There are now coins to collect and a reward chest at the end.
+
+There are also UI elements too.
