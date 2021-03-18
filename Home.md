@@ -8,7 +8,7 @@ Elevators at the side of an enemy to make them jump.
 ## Level Plan
 
 Below is the layout plan I made for my level.
-I wanted the level to introduce mechanics and features at a regular pace, while also making sense within context of the miniature story that I thought of for it.
+I wanted the level to introduce mechanics and features at a regular pace, while also making sense within the context of the miniature story that I thought of for it.
 
 The features and mechanics I wanted to include are:
 Enemies that can be defeated by "jumping" on top of them.
@@ -26,13 +26,17 @@ The plan over the next week is to add camera interactions and to make the level 
 
 ![Level as of 14/03/2021](https://cdn.discordapp.com/attachments/802926338943221782/820773655906091009/level_so_far.JPG)
 
-## Changes to make from feedback
+## Changes to make from the feedback
 Add camera transitions that allow players to see what's ahead of them. [x]
 
-Some possible objects to collect along the way. [ ]
+Some possible objects to collect along the way. [x]
 
 Change the speed of the player and enemies so that they're a little slower. [x]
 
 Possible dash mechanic. [ ]
 
 Remove the ability to wall jump. [x]
+
+## Current Level (18/03/2021)
+
+![Level as of 18/03/2021](https://cdn.discordapp.com/attachments/159379285704966144/822246760725348404/Gameview.JPG)
