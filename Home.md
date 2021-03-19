@@ -52,6 +52,10 @@ There are now coins to collect and a reward chest at the end.
 
 There are also UI elements too.
 
+## Challenges 
+
+Attempted to implement a dash mechanic
+
 ## Crediting
 
 Goblin Sprite: https://www.deviantart.com/ra2a/art/Goblin-Pixel-16x16-656801686
@@ -67,3 +71,5 @@ Level tileset: https://opengameart.org/content/minimalist-pixel-tileset
 Laoch (Character) Sprites: Jadwiga Walkowiak
 
 Parallax Script: Basil Lim (firewatersun) https://discord.com/channels/354267704212848640/754997081407619083/811278306984591400
+
+Idea for jumping goblin: Mark Lambe
