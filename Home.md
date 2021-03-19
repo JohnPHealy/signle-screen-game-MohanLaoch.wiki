@@ -52,9 +52,14 @@ There are now coins to collect and a reward chest at the end.
 
 There are also UI elements too.
 
-## Challenges 
+## Challenges and removed ideas
 
-Attempted to implement a dash mechanic
+I planned on adding a health bar, though after getting halfway through a tutorial I realised that I'd have to mess with the existing code that I 
+
+Attempted to implement a dash mechanic though similar to the health bar I realised that I'd have to mess with code and I wasn't going to take chances on messing up my project last minute.
+
+I wanted to add a sideways elevator that would push you back, though I didn't know where I'd fit it onto the level.
+
 
 ## Crediting
 
