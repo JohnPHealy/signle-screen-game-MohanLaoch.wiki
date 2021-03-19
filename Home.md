@@ -1,10 +1,5 @@
 # Single Game Screen 
 
-## Ideas and inspirations
-Sideways elevators to add interesting failed jumped consequences.
-
-Elevators at the side of an enemy to make them jump.
-
 ## Level Plan
 
 Below is the layout plan I made for my level.
@@ -17,6 +12,11 @@ A water pool below some jumps.
 Camera interactions to put emphasis on certain areas.
 
 ![Level Plan](https://cdn.discordapp.com/attachments/802926338943221782/820772864470286406/Level.jpg)
+
+## Ideas and inspirations
+Sideways elevators to add interesting failed jumped consequences.
+
+Elevators at the side of an enemy to make them jump.
 
 ## Story
 
