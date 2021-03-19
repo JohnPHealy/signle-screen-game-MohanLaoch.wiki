@@ -18,6 +18,10 @@ Camera interactions to put emphasis on certain areas.
 
 ![Level Plan](https://cdn.discordapp.com/attachments/802926338943221782/820772864470286406/Level.jpg)
 
+## Story
+
+You are Laoch Fire-Heart. An adventurer in the land of Saol. Recently in the town of Humbul you heard of goblins causing chaos from a nearby cave. You have decided to go and clear them out, along with collecting the treasure that they have stolen from traveling merchants.
+
 ## Current Level (14/03/2021)
 
 Below is the current stage of the level. 
