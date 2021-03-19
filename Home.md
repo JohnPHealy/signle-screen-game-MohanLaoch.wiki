@@ -70,6 +70,22 @@ I wanted to add a sideways elevator that would push you back, though I didn't kn
 
 ![Level as of 19/03/2021](https://cdn.discordapp.com/attachments/802926338943221782/822480274445172796/Level.jpg)
 
+## Cameras in order
+
+Main camera that follows the player.
+
+Start camera that zooms out to show the full level.
+
+The bottom left camera showing the first area of goblins.
+
+The platforms above the water camera showing the second area of goblins.
+
+The bottom right camera showing the third and final area of goblins.
+
+The ending camera zooms out to show the full level.
+
+The level completion camera shifts the camera below the level to congratulate the player on completing the level.
+
 ## Crediting
 
 Goblin Sprite: https://www.deviantart.com/ra2a/art/Goblin-Pixel-16x16-656801686
